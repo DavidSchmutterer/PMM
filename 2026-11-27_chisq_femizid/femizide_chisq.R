@@ -48,3 +48,6 @@ tab2 <- xtabs(anzahl ~ opfer_nationalitaet + taeter_nationalitaet, data = d2)
 tab2
 chisq.test(tab2)
 fisher.test(tab2)   # exakter Test bei kleinen Stichproben
+
+read.csv("data/femizide_taeter_nationalitaet_alter.csv")
++
