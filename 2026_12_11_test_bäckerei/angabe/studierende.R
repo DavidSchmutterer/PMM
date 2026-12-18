@@ -8,7 +8,7 @@
 library(tidyverse)
 
 # 1. Einlesen: ":" steht für einen fehlenden Wert
-studierende <- read_csv("daten/studierende.csv", na = ":")
+studierende <- read_csv("angabe/daten/studierende.csv", na = ":")
 
 # 2. Bereinigen: Zeilen ohne Wert und Fächer ohne Studierende fallen weg
 sauber <- studierende |>
@@ -22,7 +22,7 @@ breit <- sauber |>
 cat("\n========== 1. Kreuztabelle (Anzahl Studierende) ==========\n")
 print(breit, width = 120)
 
-# 4. Chi-Quadrat-Test: Nur die Zahlen, ohne die Spalte fach
+# 4. Chi-Quadrat-Test: Nur die Zahlen, ohne die Spaltech
 test <- chisq.test(select(breit, -fach))
 
 cat("\n========== 2. Chi-Quadrat-Test ==========\n")

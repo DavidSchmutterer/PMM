@@ -215,7 +215,7 @@ Nein, weil X^2 von der Zahl der Beobachtungen abhängt und von der Zahl der Zell
 niedrigsten Frauenanteil im Bachelor, jeweils mit dem Prozentsatz.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Gesundheit und Soziales 76.9% (höchste), Informatik und Kommunikation 20.4% (niedrigste)
 ```
 
 **4b** (3 P) Nenne drei Zellen mit der größten Abweichung. Schreibe zu jeder:
@@ -223,7 +223,9 @@ Fachrichtung, Spalte, Abweichungswert und ob dort mehr oder weniger Studierende
 beobachtet werden als erwartet.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Informatik und Kommunikation, bachelor_männlich, 79.9, mehr beobachtet als erwartet
+Pädagogik, bacelor_weiblich, 69.4, mehr beobachtet als erwartet
+Technik und Ingeniuerwesen, bachelor_männlich, 69.4, mehr beobachtet als erwartet
 ```
 
 **4c** (3 P) Beschreibe in drei bis vier Sätzen das Muster: Welche
@@ -231,12 +233,15 @@ Fachrichtungen sind von Frauen oder von Männern stärker besetzt als erwartet?
 Ändert sich das Muster vom Bachelor über den Master zum Doktorat?
 
 ```text
-<bitte hier Deine Antwort formulieren>
+Bachelor in Pädagogik, Kunst und Geisteswissenschaften sind von Frauen um einiges besser besetzt als erwartet, über den Master bis zum Doktorat sinkt die Zahl bei der Pädagogik und es sind dann am Ende sogar weniger als erwartet, bei der Kunst sind dann im Master weniger als erwartet, aber beim Doktorat dann wieder ähnlich viele mehr Studierende als erwartet. Bei den Männern im Bachelor sind Naturwissenschaften, Technik und Ingenieruwesen, Informatik und Kommunikation weit über den Erwartungen. Die Besetzungen in den Fachrichtungen sinken dann beim Master (Naturwissenschaften sogar überschätzt), und beim Dokatorat übetreffen die Besetzungen für naturwissenschaften und Technik und Igenieurwesen wieder stark die Erwartungen.
 ```
 
 **4d** (2 P) Nenne zwei mögliche Erklärungen für das Muster. Schreibe dazu
 einen Satz, was der Chi-Quadrat-Test über die Ursachen *nicht* aussagt.
 
 ```text
-<bitte hier Deine Antwort formulieren>
+1:Geschlechterstereotype: Frauen werden eher in Soziale Bereiche gelenkt und Männer eher in Technische
+2:Unterschiedliche Erwartungen an Gehalt könnten dafür sorgen dass frauen manche Fachrichtungen nicht wählen
+
+Der Chi-Quadrat-Test zeigt nur dass das Gechlecht nicht unabhängig von der Fachrichtung ist, und eben nicht warum dass so ist. Die zwei Möglichkeiten können also aus dem Test nicht herausgelesen werden.
 ```
